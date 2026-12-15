@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/List-Range.svg?branch=master)](https://travis-ci.org/karupanerura/List-Range) [![Coverage Status](http://codecov.io/github/karupanerura/List-Range/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/List-Range?branch=master)
+[![Actions Status](https://github.com/karupanerura/List-Range/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/List-Range/actions) [![Coverage Status](http://codecov.io/github/karupanerura/List-Range/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/List-Range?branch=master)
 # NAME
 
 List::Range - Range processor for integers
